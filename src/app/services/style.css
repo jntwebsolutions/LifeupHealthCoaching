@@ -1,0 +1,253 @@
+#service-page {
+  #page-banner {
+    background-image: url(../assests/services-banner.webp);
+  }
+
+  #start-now {
+    padding-top: 80px;
+    padding-bottom: 80px;
+
+    .main-head {
+      padding-bottom: 20px;
+    }
+
+    img {
+      width: 95%;
+      border: 4px solid var(--main-color);
+      border-radius: 40px;
+      height: 550px;
+      object-fit: cover;
+    }
+
+    .right {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+
+      .common-btn {
+        button {
+          margin-top: 20px;
+        }
+      }
+
+      ul {
+        padding-left: 1rem;
+
+        li {
+          list-style: disc;
+        }
+      }
+    }
+  }
+
+  /* #stay-connected {
+    background-image: url(../assests/stay-connected.webp);
+    padding-top: 50px;
+    padding-bottom: 50px;
+    color: var(--white);
+    margin-top: 50px;
+    border-radius: 40px;
+    text-align: center;
+
+    .main-head {
+      color: var(--main-color);
+      font-size: 40px;
+    }
+
+    h4 {
+      padding-bottom: 30px;
+      font-size: 18px;
+      font-weight: 700;
+      padding-top: 4px;
+    }
+
+    .textdesc {
+      color: var(--white);
+    }
+
+    .yellowBtn {
+      margin: 0 auto;
+      margin-top: 30px;
+    }
+
+    .yellowBtn button:hover {
+      background-color: var(--white);
+      color: var(--black);
+    }
+  } */
+  #newsletter {
+    margin-top: 60px;
+  }
+
+  #reclam {
+    padding-top: 80px;
+    padding-bottom: 80px;
+
+    .right {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+
+      .main-head {
+        padding-bottom: 20px;
+      }
+
+      .common-btn {
+        button {
+          margin-top: 25px;
+        }
+      }
+
+      ul {
+        li {
+          list-style: disc;
+          padding-bottom: 4px;
+        }
+      }
+
+      .all-btns {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        .common-btn button {
+          padding: 12px 25px;
+          margin-top: 10px;
+        }
+      }
+    }
+
+    .left {
+      padding-right: 80px;
+
+      .reclam-bg {
+        img {
+          border-radius: 30px;
+          height: 450px;
+          width: 80%;
+        }
+      }
+
+      .reclam-img {
+        display: flex;
+        justify-content: flex-end;
+
+        img {
+          border-radius: 30px;
+        }
+      }
+
+      .Reclaim2 {
+        margin-top: -405px;
+        height: 370px;
+        object-fit: cover;
+        width: 70%;
+        border: 4px solid var(--main-color);
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 600px) {
+  #service-page {
+    #start-now {
+      padding-top: 60px;
+      padding-bottom: 40px;
+
+      img {
+        width: 100%;
+        height: auto;
+      }
+
+      .right {
+        padding-top: 30px;
+        text-align: left;
+      }
+    }
+
+    /* #stay-connected {
+      border-radius: 0;
+      margin-top: 0;
+    } */
+
+    #reclam {
+      padding-top: 60px;
+      padding-bottom: 60px;
+
+      .left {
+        padding-right: 0px;
+
+        .Reclaim1 {
+          display: none;
+        }
+
+        .Reclaim2 {
+          margin-top: 0;
+          width: 100%;
+        }
+      }
+
+      .right {
+        padding-top: 30px;
+        text-align: center;
+
+        ul {
+          padding-left: 0;
+
+          li {
+            list-style: none;
+          }
+        }
+
+        .common-btn {
+          margin: 0 auto;
+
+          button {
+            margin-top: 20px;
+          }
+        }
+      }
+    }
+
+    #Services .main-head {
+      margin-bottom: 30px;
+    }
+  }
+}
+
+@media only screen and (min-width: 600px) and (max-width: 992px) {
+  #service-page {
+    #reclam {
+      padding-top: 50px;
+      padding-bottom: 80px;
+
+      .left {
+        padding-right: 30px;
+      }
+
+      .right {
+        padding-top: 60px;
+      }
+    }
+
+    #start-now {
+      .row {
+        flex-direction: column-reverse;
+      }
+
+      img {
+        margin-top: 30px;
+        width: 55%;
+        height: auto;
+      }
+    }
+
+  }
+}
+
+@media only screen and (min-width: 1600px) {
+  #service-page {
+    max-width: 1440px;
+    margin: 0 auto;
+  }
+}

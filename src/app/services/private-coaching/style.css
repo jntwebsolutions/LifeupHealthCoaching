@@ -1,0 +1,807 @@
+body#services-private-coaching-page {
+  .bottom-header .bottom-header-inner {
+    border-radius: 25px;
+  }
+}
+
+body#services-private-coaching-page .scrolled .bottom-header-inner {
+  border-radius: 0px;
+}
+
+#private-coaching {
+
+  /* PRIVATE COACHING */
+  #private-coaching-banner {
+    padding-bottom: 80px;
+
+    img {
+      border-radius: 40px;
+      margin-bottom: 50px;
+    }
+
+    .main-head {
+      padding-bottom: 8px;
+    }
+
+    .banner-text {
+      text-align: center;
+    }
+
+    .textbold {
+      font-weight: 600;
+      width: 60%;
+      margin: 0 auto;
+    }
+
+    .common-btn {
+      button {
+        margin-top: 20px;
+      }
+    }
+  }
+
+  /* ABOUT WILLPOWER */
+  #about-willpower {
+    padding-bottom: 80px;
+
+    .main-head {
+      text-align: center;
+    }
+
+    .about-willpower-top {
+      padding-top: 50px;
+
+      ul {
+        padding-left: 0;
+
+        li {
+          padding-bottom: 10px;
+        }
+      }
+
+      .left {
+        padding-right: 6%;
+      }
+
+      .right {
+        position: relative;
+        padding-left: 4px;
+
+        .image2 {
+          position: absolute;
+          top: 25px;
+
+          img {
+            width: 100%;
+            height: 430px;
+            border-radius: 30px;
+            width: 90%;
+          }
+        }
+
+        .image1 {
+          display: flex;
+          justify-content: flex-end;
+
+          img {
+            border-radius: 10px;
+            height: 480px;
+            object-fit: cover;
+          }
+        }
+      }
+    }
+  }
+
+  #burning-out {
+    background-color: var(--main-color);
+    padding-top: 80px;
+    padding-bottom: 80px;
+    text-align: center;
+
+    .top {
+      padding-top: 45px;
+    }
+
+    .main-head {
+      padding-bottom: 8px;
+    }
+
+    .textdesc {
+      width: 80%;
+      margin: 0 auto;
+    }
+
+    .icon-box {
+      background-color: var(--white);
+      border-radius: 20px;
+      padding: 25px;
+      height: 420px;
+
+      .icon {
+        background-color: var(--main-color);
+        width: 60px;
+        height: 60px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 50%;
+        margin: 0 auto;
+
+        img {
+          width: 40%;
+          max-width: 40%;
+        }
+      }
+
+      h3 {
+        font-size: 22px;
+        font-weight: 700;
+        padding-top: 14px;
+        padding-bottom: 8px;
+      }
+
+      .textdesc {
+        width: 100%;
+      }
+
+      .common-btn {
+
+        button {
+          margin-top: 20px;
+          padding: 12px 20px;
+          font-size: 14px;
+        }
+      }
+    }
+
+    .common-btn {
+      margin: 0 auto;
+      margin-top: 50px;
+    }
+
+    .common-btn button:hover {
+      background-color: var(--white);
+      color: var(--black);
+    }
+  }
+
+  /* EXPECT FROM PRIVATE COACHING */
+  #expect {
+    padding-top: 60px;
+    padding-bottom: 60px;
+    text-align: center;
+
+    .main-head {
+      padding-bottom: 6px;
+    }
+
+    img {
+      border-radius: 30px;
+      height: 580px;
+      object-fit: cover;
+    }
+
+    .icon-list {
+      text-align: left;
+
+      p {
+        margin-bottom: 5px;
+        font-weight: 600;
+        font-size: 20px;
+        padding-bottom: 5px;
+
+        span {
+          margin-right: 10px;
+        }
+      }
+
+      .textdesc {
+        font-weight: 400;
+        font-size: 16px;
+      }
+    }
+
+    .expect-top {
+      padding-top: 40px;
+
+      .right {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+    }
+
+    .top {
+      padding-top: 20px;
+    }
+  }
+
+  /* TRIED EVERYTHING ELSE */
+  #tried-everything-else {
+    padding-top: 30px;
+    padding-bottom: 60px;
+
+    .right {
+      position: relative;
+      padding-left: 4px;
+      display: flex;
+      justify-content: flex-end;
+
+      .image2 {
+        position: absolute;
+        top: 25px;
+
+        img {
+          width: 100%;
+          height: 480px;
+          border-radius: 30px;
+        }
+      }
+
+      .image1 {
+        display: flex;
+        justify-content: flex-end;
+
+        img {
+          border-radius: 10px;
+          height: 480px;
+          object-fit: cover;
+        }
+      }
+    }
+
+    .left {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+
+      .main-head {
+        padding-bottom: 5px;
+        margin-top: 50px;
+      }
+
+      .textdesc {
+        padding-top: 10px;
+      }
+
+      ul {
+        padding-left: 0;
+
+        li {
+          font-size: 16px;
+          padding-bottom: 10px;
+
+          span {
+            margin-right: 9px;
+          }
+        }
+      }
+
+      .common-btn button:hover {
+        background-color: var(--main-color);
+        color: var(--black);
+      }
+    }
+  }
+
+  /* DISCOVERY CALL INVITE */
+  #discovery-call-invite {
+    .discovery-call-invite-inner {
+      margin-top: 40px;
+      margin-bottom: 50px;
+      background-image: url(../../assests/Discovery\ Call\ Invite.webp);
+      padding: 60px 30px;
+      border-radius: 30px;
+      text-align: center;
+
+      .main-head {
+        color: var(--main-color);
+      }
+
+      p {
+        color: var(--white);
+        padding-top: 8px;
+        padding-bottom: 8px;
+      }
+
+      .double-btn {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+
+        .common-btn {
+          margin: inherit;
+
+          button {
+            &:hover {
+              background-color: var(--white);
+              color: var(--black);
+            }
+          }
+        }
+      }
+    }
+  }
+
+  /* MORE COURSES */
+  div#more-courses {
+    margin-top: 60px;
+  }
+
+  /* APPLY FOR COACHING NOW  */
+  #apply {
+    text-align: center;
+    color: var(--white);
+
+    .apply-inner {
+      background-image: url(../../assests/Ready\ to\ Reset.webp);
+      padding: 80px 40px;
+      border-radius: 40px;
+      width: 60%;
+
+      .main-head {
+        color: var(--white);
+      }
+
+      .textdesc {
+        color: var(--white);
+        padding-top: 10px;
+        padding-bottom: 26px;
+        width: 70%;
+        margin: 0 auto;
+        line-height: 2.2rem;
+      }
+
+      .common-btn {
+        margin: 0 auto;
+        width: 100%;
+
+        button {
+          span {
+            margin-right: 7px;
+          }
+
+          &:hover {
+            background-color: var(--white);
+            color: var(--black);
+          }
+        }
+      }
+
+      .bottom-list {
+        align-items: center;
+        gap: 15px;
+        margin-bottom: 0;
+        padding-top: 30px;
+        display: flex;
+        justify-content: center;
+
+        li {
+          color: var(--white);
+
+          span {
+            margin-right: 6px;
+          }
+        }
+      }
+    }
+  }
+
+  /* ENROLLMENT */
+  #enrollment {
+    margin-top: 100px;
+  }
+
+  #meet-your-coach {
+    padding-top: 40px;
+  }
+
+  #singlefaq {
+    padding-top: 20px;
+  }
+
+  #more-courses .right,
+  #more-courses .left {
+    height: 670px;
+  }
+}
+
+#appointment-today {
+  position: relative;
+  height: 750px;
+  margin-top: 80px;
+  margin-bottom: 80px;
+
+  .appointment-today-inner {
+    background-color: var(--main-color);
+    height: 750px;
+    position: relative;
+
+    .left {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 750px;
+      padding-right: 60px;
+      display: flex;
+      z-index: 999;
+      position: relative;
+
+      .contant {
+        text-align: center;
+
+        .textdesc {
+          width: 90%;
+          margin: 0 auto;
+          font-weight: 500;
+          padding-bottom: 20px;
+          padding-top: 10px;
+        }
+
+        .icon-list-outer {
+          display: flex;
+          justify-content: space-between;
+          padding-bottom: 25px;
+          padding-top: 5px;
+
+          .icon-list {
+            display: flex;
+            gap: 10px;
+
+            .text {
+              font-size: 15px;
+              padding-top: 3px;
+            }
+          }
+        }
+
+        .common-btn {
+          button {
+            font-size: 17px;
+            font-weight: 400;
+
+            svg {
+              margin-right: 10px;
+            }
+          }
+        }
+
+        .call-us {
+          font-size: 15px;
+          font-weight: 400;
+          padding-top: 25px;
+
+          a {
+            color: var(--black);
+          }
+        }
+      }
+
+    }
+  }
+
+
+  .appointment-today-img {
+    position: absolute;
+    top: 0;
+    height: 750px;
+    z-index: 1;
+
+    img {
+      width: 100%;
+      height: 750px;
+      object-fit: cover;
+      object-position: top;
+    }
+  }
+}
+
+
+@media only screen and (max-width: 600px) {
+  body#services-private-coaching-page .bottom-header .bottom-header-inner {
+    border-radius: 0px;
+  }
+
+  #private-coaching {
+    #private-coaching-banner {
+      padding-bottom: 50px;
+      padding-top: 30px;
+
+      .textbold {
+        width: 100%;
+      }
+
+      img {
+        border-radius: 20px;
+        margin-bottom: 30px;
+      }
+    }
+
+    #about-willpower {
+
+      .about-willpower-top {
+        padding-top: 0px;
+        text-align: center;
+
+        ul {
+          text-align: left;
+          margin-bottom: 0;
+        }
+
+        .left {
+          padding-right: 0;
+        }
+
+        .right {
+          padding-left: 0;
+          padding-right: 0;
+
+          .image1 {
+            display: none;
+          }
+
+          .image2 {
+            position: inherit;
+
+            img {
+              height: auto;
+              width: 100%;
+            }
+          }
+        }
+      }
+    }
+
+    #burning-out {
+      padding-top: 60px;
+      padding-bottom: 60px;
+
+      .textdesc {
+        width: 100%;
+      }
+
+      .top {
+        padding-top: 35px;
+
+        .icon-box {
+          height: auto;
+          padding: 40px 25px;
+          margin-bottom: 30px;
+        }
+
+        .common-btn {
+          margin: 0px auto 0 0px;
+        }
+      }
+    }
+
+    #expect {
+      padding-top: 50px;
+      padding-bottom: 0px;
+
+      .expect-top {
+        padding-top: 20px;
+
+        img {
+          height: auto;
+        }
+      }
+
+      .right {
+        padding-top: 30px;
+
+        .icon-list p {
+          font-size: 17px;
+        }
+      }
+    }
+
+    #tried-everything-else {
+      padding-top: 0px;
+      padding-bottom: 60px;
+
+      .left {
+        padding-right: 0;
+
+        .common-btn button {
+          padding: 12px 15px;
+        }
+      }
+
+      .right {
+        margin-top: 30px;
+
+        .image1 {
+          display: none;
+        }
+
+        .image2 {
+          position: inherit;
+
+          img {
+            height: auto;
+          }
+        }
+      }
+
+    }
+
+    #discovery-call-invite {
+      .discovery-call-invite-inner {
+        border-radius: 0px;
+        padding: 60px 15px 50px 15px;
+
+        .double-btn {
+          display: block;
+
+          .yellowBtn button {
+            margin-bottom: 15px;
+          }
+        }
+      }
+    }
+
+    #apply {
+      .apply-inner {
+        width: 100%;
+        padding: 40px 15px;
+
+        .textdesc {
+          width: 100%;
+        }
+
+        .bottom-list {
+          display: block;
+
+          li {
+            padding-bottom: 10px;
+          }
+        }
+      }
+    }
+
+    #enrollment {
+      margin-top: 80px;
+    }
+
+    #meet-your-coach {
+      padding-top: 0px;
+    }
+
+    #more-courses {
+      padding-bottom: 50px;
+      padding-left: 15px;
+      padding-right: 15px;
+
+      .row {
+        justify-content: center;
+      }
+
+      .right {
+        height: auto;
+      }
+
+      .more-courses-boxes {
+        padding-left: 0;
+
+        .left {
+          padding-left: 0;
+          height: auto;
+
+          .common-btn button {
+            padding: 12px 15px;
+          }
+        }
+
+        .right {
+          padding-left: 0px;
+          padding-right: 0;
+          margin-top: 0px;
+        }
+      }
+    }
+
+    #appointment-today {
+      height: auto;
+      margin-top: 60px;
+      margin-bottom: 0px;
+
+      .appointment-today-inner {
+        background-color: var(--main-color);
+        height: auto;
+        position: relative;
+        padding: 60px 15px;
+
+        .left {
+          height: auto;
+          padding-right: 0;
+
+          .contant {
+            .textdesc {
+              width: 100%;
+              padding-bottom: 10px;
+            }
+
+            .icon-list-outer {
+              display: block;
+
+              .icon-list {
+                justify-content: center;
+              }
+            }
+          }
+        }
+      }
+
+      .appointment-today-img {
+        position: inherit;
+        display: none;
+      }
+    }
+
+    #real-people-real-transformations .common-btn button {
+      margin-top: 10px;
+    }
+
+    #singlefaq {
+      padding-top: 0px;
+    }
+  }
+}
+
+@media only screen and (min-width: 600px) and (max-width:992px) {
+  #private-coaching {
+    #private-coaching-banner {
+      margin-top: 50px;
+
+      .textbold {
+        width: 100%;
+      }
+    }
+
+    #more-courses {
+      padding-bottom: 60px;
+    }
+
+    #apply {
+      .apply-inner {
+        width: 100%;
+
+        .textdesc {
+          width: 100%;
+        }
+      }
+    }
+
+    #burning-out {
+      .icon-box {
+        height: auto;
+        margin-bottom: 30px;
+      }
+
+      .expect-top {
+        flex-direction: column-reverse;
+
+      }
+    }
+
+    #expect {
+      padding-bottom: 20px;
+
+      .expect-top {
+        .right {
+          margin-top: 30px;
+        }
+      }
+    }
+  }
+
+}
+
+@media only screen and (min-width: 1600px) {
+  #private-coaching {
+    max-width: 1440px;
+    margin: 0 auto;
+  }
+}

@@ -1,0 +1,38 @@
+#parent-ask-derek {
+    #page-banner {
+        background-image: linear-gradient(rgba(0, 0, 0, 0.77),
+                /* top color (black, 60% opacity) */
+                rgba(0, 0, 0, 0.77)
+                /* bottom color (black, 60% opacity) */
+            ),
+            url(../assests/parents\ ask\ derek.webp);
+        background-position: top;
+    }
+
+    #faq {
+
+        .main-head {
+            text-align: center;
+        }
+
+        .faq-answer .full-blog {
+            display: block;
+            padding-top: 10px;
+        }
+
+        .faq-list .faq-item {
+            margin-top: 10px;
+        }
+
+        .faq-list .faq-answer p span {
+            display: block;
+        }
+    }
+}
+
+@media only screen and (min-width: 1600px) {
+    #parent-ask-derek {
+        max-width: 1440px;
+        margin: 0 auto;
+    }
+}

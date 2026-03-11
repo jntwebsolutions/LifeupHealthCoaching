@@ -1,0 +1,295 @@
+:root {
+  --main-color: #ece103;
+  --white: #fff;
+  --black: #000000;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+  font-family: var(--font-raleway);
+}
+
+p,
+.main-head {
+  color: var(--black);
+}
+
+p,
+a,
+div,
+button {
+  font-family: var(--font-rubik);
+}
+
+a {
+  text-decoration: none;
+}
+
+ul {
+  li {
+    list-style: none;
+    color: var(--black);
+  }
+}
+
+.common-btn {
+  width: fit-content;
+
+  button {
+    font-weight: 500;
+    font-size: 15px;
+    border: none;
+    padding: 12px 35px;
+    border-radius: 50px;
+    transition: background 0.4s ease, transform 0.4s ease, color 0.4s ease;
+    text-transform: capitalize;
+  }
+}
+
+.blackBtn {
+  button {
+    color: var(--white);
+    background-color: var(--black);
+  }
+}
+
+.yellowBtn {
+  button {
+    color: var(--black);
+    background-color: var(--main-color);
+
+    &:hover {
+      background-color: var(--black);
+      color: var(--white);
+    }
+  }
+}
+
+.main-head {
+  font-size: 45px;
+  line-height: 55px;
+  font-weight: 800;
+  display: inline-block;
+  z-index: 9999;
+  position: relative;
+  text-transform: capitalize;
+}
+
+.bgimg {
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.textdesc {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 22px;
+}
+
+.page-top-spacing {
+  padding-top: 130px;
+}
+
+.pattern-word {
+  position: relative;
+  display: inline-block;
+}
+
+.pattern-word::after {
+  content: "";
+  pointer-events: none;
+  background-image: url(./assests/before-img.webp);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+  width: 100px;
+  height: 90px;
+  position: absolute;
+  bottom: -13px;
+  z-index: -1;
+  left: 80%;
+  transform: translateX(-50%);
+}
+
+#page-banner {
+  border-radius: 25px;
+  height: 400px;
+  display: flex;
+  align-items: center;
+  color: var(--white);
+
+  .main-head {
+    text-align: center;
+    font-size: 50px;
+    color: var(--white);
+  }
+
+  ul {
+    padding-top: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    display: none;
+
+    li {
+      font-weight: 200;
+      color: var(--white);
+
+      a {
+        color: var(--white);
+
+        &:hover {
+          color: var(--main-color);
+        }
+      }
+    }
+  }
+}
+
+.experience {
+  background-color: var(--black);
+  color: var(--main-color);
+  width: 250px;
+  border-radius: 20px;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 20px 9px 30px;
+  display: flex;
+  font-size: 17px;
+  font-weight: 100;
+
+  span {
+    font-size: 50px;
+    font-weight: 500;
+  }
+}
+
+#pushup-challenge-page header,
+#pushup-challenge-page footer {
+  display: none;
+}
+
+@media only screen and (max-width: 600px) {
+  .page-top-spacing {
+    padding-top: 70px;
+  }
+
+  #page-banner {
+    height: 300px;
+    border-radius: 0;
+
+    .main-head {
+      font-size: 35px !important;
+    }
+  }
+
+  .pattern-word::after {
+    display: none;
+  }
+
+}
+
+@media only screen and (min-width: 600px) and (max-width: 992px) {
+  .page-top-spacing {
+    padding-top: 80px;
+  }
+
+  .space {
+    margin-left: 0px;
+    margin-right: 0px;
+  }
+
+  .tablet-spacing-add {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .main-head {
+    font-size: 40px !important;
+    line-height: 58px !important;
+  }
+
+  .mobile-spacing-remove {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  #page-banner {
+    .main-head {
+      font-size: 45px !important;
+    }
+  }
+}
+
+/* 404 page  */
+.notfound-container {
+  padding-top: 180px;
+  padding-bottom: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.notfound-box {
+  text-align: center;
+  max-width: 60%;
+  width: 60%;
+  background: #ffffff;
+  padding: 50px 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.notfound-code {
+  font-size: 140px;
+  font-weight: 800;
+  margin: 0;
+  color: #111827;
+}
+
+.notfound-title {
+  font-size: 28px;
+  margin: 15px 0;
+  color: #000;
+}
+
+.notfound-text {
+  font-size: 16px;
+  color: #6b7280;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.notfound-container .common-btn {
+  color: var(--white);
+  background-color: var(--black);
+  margin-top: 70px;
+  text-transform: capitalize;
+  border: none;
+  border-radius: 50px;
+  padding: 12px 35px;
+  font-size: 15px;
+  font-weight: 500;
+  transition: background .4s, transform .4s, color .4s;
+}
+
+.notfound-container .common-btn:hover {
+  background-color: var(--main-color);
+  color: #000;
+}
+
+@media only screen and (min-width: 1600px) {
+  #page-banner {
+    margin-top: 20px;
+  }
+}

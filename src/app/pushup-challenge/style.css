@@ -1,0 +1,1163 @@
+.stroke-through {
+    text-decoration: line-through
+}
+
+#sales-page .main-head {
+    z-index: 2;
+}
+
+#sales-header {
+    background-color: var(--main-color);
+    padding: 6px 0;
+}
+
+#sales-header .main-head {
+    text-transform: uppercase;
+    font-size: 32px;
+    margin-bottom: 0;
+}
+
+#sales-header .all-funfact {
+    display: flex;
+    justify-content: space-between;
+}
+
+#sales-header .all-funfact .funfact {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#sales-header .funfact h3 {
+    font-size: 22px;
+    font-family: var(--font-rubik);
+    font-weight: 800;
+    margin-bottom: 0;
+    color: #FF0000;
+}
+
+#sales-header .funfact p {
+    margin-bottom: 0;
+    text-transform: uppercase;
+    font-size: 13px;
+    color: #FF0000;
+}
+
+/* SALES BANNER */
+#sales-banner {
+    background-color: #000;
+    padding: 60px 0;
+}
+
+#sales-banner .left h2 {
+    color: var(--white);
+    font-weight: 600;
+    text-transform: capitalize;
+    line-height: 3.5rem;
+    font-size: 36px;
+}
+
+#sales-banner .left button {
+    margin-top: 15px;
+    text-transform: uppercase;
+}
+
+#sales-banner .left button:hover {
+    background-color: var(--white);
+    color: var(--black);
+}
+
+#sales-banner .left button span {
+    margin-right: 5px;
+}
+
+#sales-banner .left button svg {
+    margin-left: 10px;
+}
+
+#sales-banner .left h2 span {
+    text-transform: uppercase;
+    color: var(--main-color);
+    font-size: 37px;
+    text-decoration: underline;
+}
+
+#sales-banner .right img {
+    border-radius: 15px;
+}
+
+
+
+
+#sales-banner .banner-bottom {
+    background-color: #fff;
+    color: #000;
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.15);
+    border: 3px solid var(--main-color);
+    padding: 15px 60px 15px 20px;
+    border-radius: 20px;
+    margin-top: 60px;
+}
+
+#sales-banner .banner-bottom p {
+    color: var(--black);
+    margin-bottom: 0;
+    font-size: 19px;
+    line-height: 2.1rem;
+}
+
+#sales-banner .banner-bottom p .bold {
+    text-transform: uppercase;
+    font-weight: 500;
+    font-size: 18px;
+    text-decoration: underline;
+}
+
+#sales-banner .banner-bottom p .stroke-through {
+    text-decoration: line-through;
+    color: #000000CC;
+    font-weight: 500;
+}
+
+#sales-banner .video-thumb {
+    position: relative;
+    cursor: pointer;
+}
+
+#sales-banner .play-icon {
+    position: absolute;
+    inset: 0;
+    margin: auto;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--main-color);
+    font-size: 31px;
+    transition: transform .3s ease;
+}
+
+#sales-banner .play-icon svg {
+    color: #ff0033;
+    font-size: 65px;
+}
+
+#sales-banner .video-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.8);
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#sales-banner .video-modal {
+    position: relative;
+    width: 90%;
+    max-width: 900px;
+}
+
+#sales-banner .video-wrapper {
+    position: relative;
+    padding-top: 56.25%;
+    /* 16:9 */
+}
+
+#sales-banner .video-wrapper iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+
+#sales-banner .close-btn {
+    color: #000;
+    background-color: #fff;
+    border: none;
+    width: 25px;
+    height: 25px;
+    font-size: 18px;
+    position: absolute;
+    top: -30px;
+    right: 0;
+    border-radius: 50%;
+}
+
+#real-people {
+    padding-top: 80px;
+    padding-bottom: 80px;
+    background-image: url(../assests/real-people-bg-sales-page.png);
+}
+
+#real-people .main-head.pattern {
+    text-align: center;
+    padding-bottom: 40px;
+    font-weight: 700;
+}
+
+#real-people .main-head.pattern span {
+    text-decoration: underline;
+}
+
+#real-people .box {
+    background-color: #000;
+    border-radius: 20px;
+    padding: 30px;
+    color: #fff;
+    height: 370px;
+}
+
+#real-people .box .main-head {
+    text-align: center;
+    font-family: var(--font-raleway);
+    color: var(--white);
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 2rem;
+}
+
+#real-people .slick-track {
+    gap: 15px;
+    display: flex;
+}
+
+#real-people .textdesc {
+    color: #fff;
+    font-family: var(--font-raleway);
+    line-height: 1.4rem;
+    font-size: 15px;
+}
+
+#real-people .box img {
+    margin-top: 4px;
+    margin-bottom: 14px;
+}
+
+#get-inside {
+    background-image: url(../assests/Here’s\ What\ You\ Get\ Inside...webp);
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+#get-inside .main-head,
+#features-benefits .main-head {
+    text-align: center;
+    color: var(--white);
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+#get-inside .main-head span {
+    text-decoration: underline;
+}
+
+#get-inside .get-inside-box {
+    background-color: var(--white);
+    box-shadow: 0 0 4px rgba(0, 0, 0, .25);
+    display: flex;
+    width: 100%;
+    border-radius: 20px;
+    margin-top: 30px;
+}
+
+#get-inside .get-inside-box.black .left {
+    background-color: var(--black);
+}
+
+#get-inside .get-inside-box.black .left svg {
+    color: var(--white);
+}
+
+#get-inside .get-inside-box .left {
+    width: 8%;
+    background-color: var(--main-color);
+    border-radius: 20px 0 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#get-inside .get-inside-box .left svg {
+    color: var(--black);
+    font-size: 35px;
+}
+
+#get-inside .get-inside-box .right {
+    width: 82%;
+    padding: 20px;
+}
+
+#get-inside .get-inside-box .right h3 {
+    font-size: 25px;
+    font-weight: 800;
+    margin-bottom: 5px;
+}
+
+#get-inside .get-inside-box .right p {
+    margin-bottom: 0;
+    font-size: 20px;
+}
+
+#get-inside .common-btn {
+    margin: 0 auto;
+    margin-top: 50px;
+}
+
+#get-inside .yellowBtn button {
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+}
+
+#get-inside .secure-checkout {
+    padding-top: 30px;
+}
+
+#get-inside .secure-checkout p {
+    margin-bottom: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--white);
+    font-weight: 300;
+}
+
+#features-benefits {
+    padding-top: 80px;
+    padding-bottom: 80px;
+    background-image: url(../assests/Breakdown\ of\ Features\ &\ Benefits.webp);
+}
+
+#features-benefits .main-head {
+    color: var(--black);
+    margin-bottom: 0;
+}
+
+#features-benefits .main-head span {
+    text-decoration: underline;
+}
+
+#features-benefits .box {
+    box-shadow: 0 0 4px rgba(0, 0, 0, .25);
+    padding: 45px 25px;
+    background-color: var(--white);
+    border-radius: 20px;
+    margin-top: 35px;
+}
+
+#features-benefits .box .left {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+#features-benefits .box .left h3 {
+    padding-bottom: 0px;
+    font-weight: bold;
+    margin-bottom: 1.2rem;
+    color: #000
+}
+
+#features-benefits .box .left h3 span {
+    text-decoration: underline;
+}
+
+#features-benefits .box .right {
+    display: flex;
+    justify-content: flex-end;
+}
+
+#features-benefits .box .right img {
+    border-radius: 20px;
+    width: 90%;
+    object-fit: cover;
+}
+
+#features-benefits .box .common-btn button {
+    margin-top: 0.8rem;
+    background-color: var(--black);
+    color: var(--white);
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+#features-benefits .box .common-btn button:hover {
+    background-color: var(--main-color);
+    color: var(--black);
+}
+
+#features-benefits .box .common-btn button span {
+    margin-right: 5px;
+}
+
+/* IF THIS SOUNDS LIKE YOU…  */
+#sounds .left {
+    background-image: url(../assests/If\ This\ Sounds\ Like\ You.webp);
+}
+
+#sounds .right {
+    background-color: var(--black);
+    color: var(--white);
+}
+
+#sounds .right .main-head {
+    color: var(--white);
+    font-weight: bold;
+    padding-bottom: 20px;
+}
+
+#sounds .right {
+    padding-top: 80px;
+    padding-bottom: 80px;
+    padding-left: 60px;
+    padding-right: 60px;
+}
+
+#sounds .right .box {
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+#sounds .right .main-head span {
+    text-decoration: underline;
+    color: var(--main-color);
+}
+
+#sounds .right h2 {
+    color: var(--main-color);
+    font-style: italic;
+    font-size: 40px;
+    font-weight: 700;
+}
+
+#sounds .right p {
+    color: var(--white);
+    font-size: 18px;
+    line-height: 1.7rem;
+    font-weight: 400;
+}
+
+#sounds .right p span {
+    text-decoration: underline;
+}
+
+#sounds .right .yellow-box {
+    background-color: var(--main-color);
+    color: var(--black);
+    padding: 30px 20px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+#sounds .right .yellow-box h3 {
+    font-weight: bold;
+    font-size: 28px;
+}
+
+#sounds .right .yellow-box {
+    margin-top: 20px;
+}
+
+#sounds .right .yellow-box p {
+    color: var(--black);
+    margin-bottom: 0;
+    font-size: 18px;
+}
+
+#actually-work {
+    padding-top: 80px;
+    padding-bottom: 80px;
+    background-image: url(../assests/Breakdown\ of\ Features\ &\ Benefits.webp);
+}
+
+#actually-work .box {
+    background-color: var(--white);
+    border: 3px solid var(--black);
+    padding: 45px 35px;
+    border-radius: 20px;
+    color: var(--black);
+    height: 300px;
+}
+
+#actually-work .top {
+    padding-top: 50px;
+}
+
+#actually-work .top .right,
+#actually-work .top .left {
+    margin-bottom: 30px;
+}
+
+#actually-work .box .textdesc {
+    margin-bottom: 0;
+}
+
+#actually-work .main-head {
+    text-align: center;
+    width: 80%;
+    margin: 0 auto;
+    font-weight: 700;
+}
+
+#actually-work .main-head span {
+    text-decoration: underline;
+}
+
+#actually-work .box h3 {
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 2.1rem;
+}
+
+#actually-work .box h3 span {
+    text-decoration: underline;
+}
+
+#actually-work .box p {
+    font-size: 16px;
+    line-height: 1.6rem;
+}
+
+/* LIMITED OFFER  */
+#limited-offer {
+    background-image: url(../assests/Limited\ Offer.webp);
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+#limited-offer .main-head {
+    color: var(--white);
+    text-align: center;
+    font-weight: bold;
+    padding-bottom: 50px;
+}
+
+#limited-offer .main-head span {
+    text-decoration: underline;
+}
+
+
+
+#limited-offer .limited-offer-box .row {
+    border: 2px solid var(--main-color);
+    border-radius: 20px;
+    padding: 30px;
+    background-color: #FFFFFF33;
+    width: 80%;
+    margin: 0 auto;
+}
+
+#limited-offer .limited-offer-box ul {
+    padding-left: 0;
+}
+
+#limited-offer .limited-offer-box ul li {
+    color: var(--white);
+    font-size: 17px;
+    font-weight: 300;
+    margin-bottom: 20px;
+}
+
+#limited-offer .limited-offer-box ul li span {
+    margin-right: 15px;
+    color: var(--main-color);
+}
+
+#limited-offer .limited-offer-box img {
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+#limited-offer .limited-offer-box .custom-border {
+    width: 98%;
+    margin: 0 auto;
+    border: 0.7px solid #FFFFFF80;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+#limited-offer .limited-offer-box .total h3,
+#limited-offer .limited-offer-box .total h2,
+#limited-offer .limited-offer-box .value h3,
+#limited-offer .limited-offer-box .value h2 {
+    color: var(--white);
+}
+
+#limited-offer .limited-offer-box .total h3,
+#limited-offer .limited-offer-box .value h3 {
+    font-weight: 400;
+    font-size: 20px;
+    padding-bottom: 5px;
+}
+
+#limited-offer .limited-offer-box .total h2,
+#limited-offer .limited-offer-box .value h2 {
+    font-size: 20px;
+    font-weight: 800;
+    color: var(--main-color);
+}
+
+#limited-offer .limited-offer-box .value h3,
+#limited-offer .limited-offer-box .value h2 {
+    display: flex;
+    justify-content: flex-end;
+}
+
+#limited-offer .limited-offer-box .common-btn {
+    margin: 0 auto;
+    display: flex;
+    margin-top: 50px;
+}
+
+#limited-offer .limited-offer-box .common-btn button {
+    text-transform: uppercase;
+}
+
+#limited-offer .limited-offer-box .common-btn button:hover {
+    background-color: var(--white);
+    color: var(--black);
+}
+
+/* IMAGINE WAKING */
+#imagine-waking {
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+#imagine-waking .main-head {
+    text-align: center;
+    font-weight: bold;
+}
+
+#imagine-waking .main-head span {
+    text-decoration: underline;
+}
+
+#imagine-waking .textdesc {
+    text-align: center;
+    padding-top: 5px;
+    width: 80%;
+    margin: 0 auto;
+}
+
+#imagine-waking .top {
+    margin-top: 55px;
+}
+
+#imagine-waking .top h3 {
+    font-weight: bold;
+    font-size: 40px;
+    padding-bottom: 30px;
+}
+
+#imagine-waking .box li {
+    list-style: none;
+    font-size: 20px;
+    font-weight: 600;
+    font-family: var(--font-rubik);
+    display: flex;
+}
+
+#imagine-waking .box li p {
+    margin-bottom: 0;
+}
+
+#imagine-waking .box span {
+    color: #008000;
+}
+
+#imagine-waking .box span svg {
+    font-size: 26px;
+    margin-right: 26px;
+}
+
+#imagine-waking .box {
+    background-color: #FFF7D7;
+    padding-left: 25px;
+    padding-right: 25px;
+    border-left: 4px solid #008000;
+    margin-bottom: 25px;
+    height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#imagine-waking .starts-today {
+    background-color: #000;
+    border: 3px solid #ECE103;
+    border-radius: 10px;
+    padding: 40px;
+    text-align: center;
+    margin-top: 80px;
+}
+
+#imagine-waking .starts-today p {
+    color: var(--white);
+    margin-bottom: 0;
+    font-size: 24px;
+    width: 90%;
+    margin: 0 auto;
+}
+
+#imagine-waking .starts-today h3 {
+    color: var(--white);
+    font-weight: 800;
+    padding-top: 20px;
+}
+
+#imagine-waking .starts-today h3 span {
+    text-decoration: underline;
+    color: var(--main-color);
+}
+
+#imagine-waking .common-btn {
+    margin: 0 auto;
+}
+
+#imagine-waking .common-btn button {
+    margin-top: 20px;
+    text-transform: uppercase;
+}
+
+/* YOUR MOMENT */
+#your-moment {
+    background-color: var(--black);
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+#your-moment .main-head {
+    color: var(--white);
+    font-family: var(--font-rubik);
+    font-size: 35px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+#your-moment .main-head span {
+    text-decoration: underline;
+}
+
+#your-moment .common-btn {
+    display: block;
+    width: 100%;
+    margin-bottom: 15px;
+    cursor: auto;
+}
+
+#your-moment .common-btn button {
+    width: 350px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-transform: uppercase;
+}
+
+#your-moment .main-head .yellow-text {
+    color: var(--main-color);
+    text-decoration: none;
+}
+
+#your-moment .whiteBtn button:hover {
+    background-color: var(--main-color);
+}
+
+#your-moment .yellowBtn button:hover {
+    background-color: var(--white);
+    color: var(--black);
+}
+
+@media screen and (max-width: 600px) {
+    body#sales-page-page .remove-spacing {
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    /* SALES HEADER */
+    #sales-header {
+        padding: 15px;
+    }
+
+    #sales-header .main-head {
+        font-size: 24px !important;
+        line-height: 36px !important;
+        text-align: center;
+    }
+
+    #sales-header .all-funfact {
+        padding-top: 20px;
+    }
+
+    /* SALES BANNER */
+    #sales-banner {
+        padding: 40px 15px;
+    }
+
+    #sales-banner .left {
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+    #sales-banner .left h2 {
+        font-size: 30px;
+        line-height: 3rem;
+    }
+
+    #sales-banner .left h2 span {
+        font-size: 28px;
+    }
+
+    #sales-banner .left button {
+        font-size: 13px;
+    }
+
+    #sales-banner .banner-bottom {
+        padding: 15px;
+        margin-top: 40px;
+    }
+
+    #sales-banner .banner-bottom p {
+        text-align: center;
+    }
+
+    /* REAL PEOPLE. REAL TRANSFORMATIONS */
+    #real-people {
+        padding: 60px 15px;
+        overflow-y: hidden;
+    }
+
+    /* REAL PEOPLE. REAL TRANSFORMATIONS */
+    #real-people .slick-track {
+        gap: 0;
+    }
+
+    #real-people .slick-slider {
+        padding: 0;
+    }
+
+    #real-people .main-head.pattern {
+        padding: 0;
+        padding-bottom: 20px;
+    }
+
+    #real-people .box {
+        height: auto;
+        padding: 25px;
+    }
+
+    #real-people .box .main-head {
+        font-size: 25px !important;
+    }
+
+    /* HERE’S WHAT YOU GET INSIDE... */
+    #get-inside {
+        padding: 60px 15px;
+    }
+
+    #get-inside .get-inside-box {
+        width: auto;
+    }
+
+    #get-inside .main-head,
+    #features-benefits .main-head {
+        padding-left: 0;
+        padding-right: 0;
+        margin-bottom: 0px;
+    }
+
+    #get-inside .get-inside-box .left {
+        width: 20%;
+    }
+
+    #get-inside .get-inside-box .right {
+        width: 80%;
+    }
+
+    #get-inside .get-inside-box .right h3 {
+        font-size: 20px;
+    }
+
+    #get-inside .get-inside-box .right p {
+        font-size: 18px;
+    }
+
+    #get-inside .yellowBtn button {
+        font-size: 13px;
+    }
+
+    #get-inside .common-btn {
+        padding: 0;
+    }
+
+    /* BREAKDOWN OF FEATURES & BENEFITS */
+    #features-benefits {
+        padding: 60px 15px;
+    }
+
+    #features-benefits .box {
+        margin-top: 30px;
+    }
+
+    #features-benefits .box {
+        padding: 30px 5px;
+    }
+
+    #features-benefits .box .left {
+        padding-top: 0;
+    }
+
+    #features-benefits .box .right img {
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    /* IF THIS SOUNDS LIKE YOU… */
+    #sounds .left {
+        height: 500px;
+        object-position: top;
+        background-position: top;
+    }
+
+    #sounds .right {
+        padding: 40px 15px;
+    }
+
+    #sounds .right .yellow-box h3 {
+        font-size: 24px;
+    }
+
+    /* ACTUALLY WORK  */
+    #actually-work {
+        padding: 60px 15px 50px 15px;
+    }
+
+    #actually-work .main-head {
+        width: 100%;
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    #actually-work .top {
+        padding-top: 30px;
+    }
+
+    #actually-work .box {
+        height: auto;
+        padding: 30px 25px;
+        text-align: center;
+    }
+
+    #actually-work .top .right,
+    #actually-work .top .left {
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    /* LIMITED OFFER */
+    #limited-offer .main-head,
+    #limited-offer .limited-offer-box {
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    #limited-offer {
+        padding: 50px 15px;
+    }
+
+    #limited-offer .main-head {
+        padding-bottom: 30px;
+    }
+
+    #limited-offer .limited-offer-box .row {
+        width: 100%;
+        padding: 40px 15px 20px;
+    }
+
+    #limited-offer .limited-offer-box img {
+        width: 100%;
+        height: auto;
+    }
+
+    #limited-offer .limited-offer-box .total {
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    /* IMAGINE WAKING  */
+    #imagine-waking {
+        padding: 60px 15px;
+    }
+
+    #imagine-waking .main-head {
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    #imagine-waking .textdesc {
+        width: 100%;
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    #imagine-waking .top h3 {
+        font-size: 30px;
+        text-align: center;
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    #imagine-waking .box {
+        height: 150px;
+        padding-left: 5px;
+        padding-right: 15px;
+    }
+
+    #imagine-waking .box li p {
+        font-size: 16px;
+    }
+
+    #imagine-waking .starts-today {
+        margin-top: 60px;
+    }
+
+    #imagine-waking .starts-today {
+        padding: 40px 15px;
+    }
+
+    #imagine-waking .starts-today p {
+        width: 100%;
+        padding: 0;
+    }
+
+    #imagine-waking .common-btn {
+        padding: 0;
+    }
+
+    #imagine-waking .common-btn button {
+        padding: 12px 25px;
+        font-size: 13px;
+    }
+
+    #your-moment {
+        padding: 60px 15px;
+    }
+
+    #your-moment .main-head,
+    #your-moment .common-btn {
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    #your-moment .common-btn button {
+        width: 100%;
+    }
+}
+
+@media screen and (min-width: 600px) and (max-width:992px) {
+    body#sales-page-page .remove-spacing {
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    /* SALES HEADER */
+    #sales-header {
+        padding: 20px;
+    }
+
+    #sales-header .row {
+        align-items: center;
+    }
+
+    #sales-header .main-head {
+        font-size: 30px !important;
+        line-height: 40px !important;
+    }
+
+    #sales-header .all-funfact {
+        width: 400px;
+        margin: 0 auto;
+        margin-top: 20px;
+    }
+
+    /* BANNER */
+    #sales-banner {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    #sales-banner .left {
+        margin-bottom: 40px;
+    }
+
+    /* REAL PEOPLE. REAL TRANSFORMATIONS  */
+    #real-people .box {
+        height: 400px;
+    }
+
+    #real-people .box .main-head {
+        font-size: 30px;
+    }
+
+    #real-people .slick-track {
+        gap: 0px;
+    }
+
+    #real-people .slick-slider {
+        padding: 0;
+    }
+
+    /* HERE’S WHAT YOU GET INSIDE...  */
+    #get-inside {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    #get-inside .get-inside-box {
+        width: auto;
+    }
+
+    /* IF THIS SOUNDS LIKE YOU…  */
+    #sounds .right {
+        padding: 50px 30px;
+    }
+
+    /* ACTUALLY WORK */
+    #actually-work .box {
+        height: 380px;
+        padding: 35px 25px;
+    }
+
+
+
+    /* LIMITED OFFER */
+    #limited-offer .limited-offer-box .row {
+        width: 100%;
+    }
+
+    #limited-offer .limited-offer-box img {
+        width: 100%;
+    }
+}
+
+
+@media (min-width: 1400px) {
+    section#sounds {
+        background-color: var(--black);
+    }
+
+    section#sounds .container-fluid {
+        max-width: 1320px;
+        margin: 0 auto;
+        padding-top: 80px;
+        padding-bottom: 80px;
+    }
+}

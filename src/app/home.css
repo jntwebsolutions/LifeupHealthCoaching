@@ -1,0 +1,583 @@
+#home {
+
+  /* BANNER */
+  #banner {
+    background-color: #000;
+    padding-top: 60px;
+    padding-bottom: 103px;
+    border-radius: 40px;
+
+    .slick-prev {
+      bottom: -50px;
+      top: 50%;
+      left: -5%;
+      cursor: pointer;
+    }
+
+    .slick-next {
+      bottom: -50px;
+      top: 50%;
+      right: -3%;
+      cursor: pointer;
+    }
+
+    .slick-prev:before {
+      content: url("./assests/left-arrow.png");
+
+    }
+
+    .slick-prev:before,
+    .slick-next:before {
+      font-size: 35px;
+    }
+
+    .slick-next:before {
+      color: var(--main-color);
+      content: url("./assests/right-arrow.png");
+    }
+
+    .common-btn button {
+      text-transform: capitalize;
+    }
+
+
+    .img {
+      display: flex;
+      justify-content: flex-end;
+
+      img {
+        border-radius: 30px;
+        width: 90%;
+        height: 450px;
+        object-fit: cover;
+        object-position: top;
+      }
+    }
+
+    .small-head {
+      color: var(--main-color);
+      font-weight: 100;
+      font-size: 16px;
+      padding-bottom: 12px;
+    }
+
+    .main-head {
+      color: var(--white);
+    }
+
+    .textdesc {
+      padding-top: 12px;
+      color: var(--white);
+      font-weight: 200;
+      line-height: 28px;
+    }
+
+    .common-btn button {
+      &:hover {
+        background-color: var(--white);
+        color: var(--black);
+      }
+    }
+
+    .middle-slide {
+      .text {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding-top: 100px;
+        width: 80%;
+        margin: 0 auto;
+
+        .main-head {
+          text-align: center;
+        }
+
+        .textdesc {
+          text-align: center;
+        }
+      }
+    }
+  }
+
+  /* NOTE */
+  #note-from-derek {
+    padding-top: 120px;
+    padding-bottom: 120px;
+
+    .left {
+      .NoteDerek {
+        position: relative;
+
+        img {
+          width: 90%;
+          height: 90%;
+
+        }
+      }
+
+      .YellowBg {
+        height: 550px !important;
+        border-radius: 30px;
+        width: 350px !important;
+      }
+
+      .A-Note-from-Derek {
+        position: absolute;
+        left: 90px;
+        height: 400px !important;
+        width: 330px !important;
+        object-fit: cover;
+        top: 10%;
+        border-radius: 30px;
+        border: 4px solid var(--main-color);
+      }
+
+      .NoteDerekName {
+        color: #000;
+        margin-top: -50px;
+        padding-left: 60px;
+        font-size: 24px;
+        font-weight: bolder;
+        z-index: 9999;
+        position: relative;
+      }
+    }
+
+    .right {
+      .p-b-0 {
+        padding-bottom: 0;
+        margin-bottom: 0;
+      }
+
+      .health-related {
+        gap: 70px;
+        display: flex;
+        padding-left: 18px;
+        padding-top: 9px;
+
+        li {
+          list-style: circle;
+        }
+      }
+
+      .main-head {
+        padding-top: 10px;
+      }
+
+      .textdesc {
+        line-height: 28px;
+      }
+    }
+
+    .derek {
+      padding-bottom: 15px;
+    }
+
+    .pattern {
+      padding-top: 10px;
+      padding-bottom: 10px;
+    }
+
+    .quote {
+      svg {
+        font-size: 20px;
+        margin-left: 10px;
+        color: var(--main-color);
+      }
+    }
+
+    .experience {
+      margin-top: 30px;
+    }
+  }
+
+  /* NEWSLETTER */
+  #real-people {
+    background-color: var(--main-color);
+    padding-top: 80px;
+    padding-bottom: 100px;
+    text-align: center;
+
+    .slick-slider .slick-dots {
+      margin-top: 40px;
+    }
+
+    .slick-slider .slick-dots li {
+      margin: 0 13px;
+    }
+
+    .slick-dots li button:before {
+      font-size: 25px;
+      top: 20px;
+    }
+
+    .slick-dots li.slick-active button:before {
+      color: #000;
+      opacity: 1;
+    }
+
+    .before-after-slider__first-photo-container,
+    .before-after-slider__second-photo-container {
+      height: 550px;
+    }
+
+    .real-people-slider {
+      margin: 0 auto;
+      width: 100%;
+      margin-top: 40px;
+      padding: 0 30px;
+
+      img {
+        width: 100%;
+        max-width: 100%;
+      }
+
+      .before-after {
+        width: 100%;
+        display: flex;
+        margin-top: -20px;
+
+        .before,
+        .after {
+          width: 50%;
+          margin-top: -60px;
+
+          p {
+            background-color: var(--black);
+            color: var(--white);
+            width: 50%;
+            padding: 13px;
+            margin: 0 auto;
+            border-radius: 50px;
+            text-transform: uppercase;
+            font-size: 15px;
+            letter-spacing: 0.99px;
+          }
+        }
+      }
+
+      .real-people-slider-content {
+        margin-top: 55px;
+
+        .main-head {
+          font-size: 40px;
+          padding-bottom: 10px;
+        }
+      }
+    }
+
+    .slick-next:before {
+      content: "";
+      display: inline-block;
+      width: 30px;
+      height: 30px;
+      background-image: url("./assests/right-arrow.webp");
+      background-size: contain;
+      background-repeat: no-repeat;
+    }
+
+    .slick-prev:before {
+      content: "";
+      display: inline-block;
+      width: 30px;
+      height: 30px;
+      background-image: url("./assests/left-arrow.webp");
+      background-size: contain;
+      background-repeat: no-repeat;
+    }
+
+    .slick-prev {
+      left: 0px;
+      top: 40%;
+    }
+
+    .slick-next {
+      right: 0px;
+      top: 40%;
+    }
+  }
+}
+
+@media only screen and (max-width: 600px) {
+  #home {
+    #banner {
+      padding-left: 5px;
+      padding-right: 5px;
+      border-radius: 0;
+      padding-bottom: 30px;
+
+      .mobile-spacing-remove {
+        text-align: center;
+      }
+
+      .img {
+        margin-top: 30px;
+
+        img {
+          width: 100%;
+          height: 350px;
+        }
+      }
+
+      .small-head {
+        font-size: 14px;
+        padding-bottom: 6px;
+      }
+
+      .slick-next {
+        right: 40%;
+        display: none !important;
+      }
+
+      .slick-prev {
+        left: 40%;
+        display: none !important;
+      }
+    }
+
+    #note-from-derek {
+      padding-top: 60px;
+      padding-bottom: 60px;
+
+      .right {
+        text-align: center;
+
+        .health-related {
+          display: block;
+
+          li {
+            list-style: none;
+          }
+        }
+
+        .main-head {
+          padding-top: 10px;
+        }
+
+        .experience {
+          margin: 0 auto;
+          text-align: left;
+        }
+      }
+
+      .left {
+        .YellowBg {
+          display: none;
+        }
+
+        .NoteDerekName {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          padding-left: 0;
+          color: #fff;
+        }
+
+        .A-Note-from-Derek {
+          position: inherit;
+          left: inherit;
+          height: 100% !important;
+          width: 100% !important;
+          object-fit: cover;
+          top: 10%;
+          border-radius: 30px;
+          margin-top: 30px;
+        }
+      }
+
+      .row {
+        flex-direction: column-reverse;
+      }
+    }
+
+    #Services {
+      padding-top: 60px;
+
+      .arrow-down,
+      .arrow-down-right {
+        width: 50px;
+      }
+
+      .main-head {
+        margin-bottom: 35px;
+      }
+    }
+
+    #real-people {
+      margin-top: 0;
+      padding-top: 60px;
+      padding-bottom: 60px;
+      overflow: hidden;
+      padding-left: 15px;
+      padding-right: 15px;
+
+      .slick-slider {
+        padding: 0;
+      }
+
+      .slick-next,
+      .slick-prev {
+        top: 50%;
+      }
+
+      .real-people-slider {
+        width: 100%;
+        padding: 0 0px;
+        margin-top: 10px;
+
+        .before-after {
+
+          .before,
+          .after {
+            margin-top: 30px;
+
+            p {
+              width: 90%;
+            }
+          }
+        }
+
+        .real-people-slider-content {
+          margin-top: 20px;
+        }
+      }
+    }
+  }
+}
+
+@media only screen and (min-width: 600px) and (max-width: 992px) {
+  .main-head {
+    font-size: 45px !important;
+    line-height: 56px !important;
+  }
+
+  #home {
+    #banner {
+      padding-left: 15px;
+      padding-right: 15px;
+      margin-top: -10px;
+      border-radius: 0;
+
+      .text {
+        text-align: center;
+
+        .main-head {
+          line-height: 55px !important;
+        }
+      }
+
+      .img {
+        justify-content: flex-start;
+        margin-top: 30px;
+
+        img {
+          width: 80%;
+          margin: 0 auto;
+        }
+      }
+
+      .slick-prev {
+        left: 0%;
+      }
+
+      .slick-next {
+        right: 0%;
+      }
+    }
+
+    #note-from-derek {
+      padding-top: 80px;
+      padding-bottom: 80px;
+
+      .left {
+        .NoteDerekName {
+          margin-top: -90px;
+        }
+
+        .BgDark {
+          display: none;
+        }
+
+        .A-Note-from-Derek {
+          position: inherit;
+          margin-left: -150px;
+        }
+
+        .NoteDerek {
+          position: inherit;
+          margin-left: 0px;
+          justify-content: inherit;
+          top: inherit;
+          margin-bottom: 30px;
+
+          img {
+            width: auto;
+          }
+        }
+      }
+
+      .right {
+        padding-top: 50px;
+
+        .main-head {
+          padding-top: 15px;
+        }
+      }
+    }
+
+    #Services {
+      .main-head {
+        margin-bottom: 40px;
+      }
+    }
+
+    #real-people {
+      .real-people-slider {
+        width: 100%;
+        padding: 0 20px;
+
+        .before-after {
+
+          .before,
+          .after {
+            margin-top: 35px;
+
+            p {
+              width: 90%;
+            }
+          }
+
+        }
+
+        .real-people-slider-content {
+          margin-top: 25px;
+
+          .main-head {
+            font-size: 30px !important;
+            padding-bottom: 0;
+          }
+        }
+      }
+    }
+  }
+}
+
+@media only screen and (min-width: 1600px) {
+  #home {
+    max-width: 1440px;
+    margin: 0 auto;
+
+    #banner {
+      margin-top: 20px;
+    }
+
+    #banner .slick-slider .slick-prev {
+      left: -3%;
+    }
+
+    #banner .slick-slider .slick-next {
+      right: -2%;
+    }
+  }
+}

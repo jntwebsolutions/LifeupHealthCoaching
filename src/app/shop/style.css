@@ -1,0 +1,222 @@
+#shop {
+  #page-banner {
+    background-image: url(../assests/services-banner.webp);
+  }
+
+  #filter {
+    padding-top: 60px;
+
+    .total-prodoucts,
+    .search-filter {
+      background-color: #000;
+      height: 80px;
+      padding: 20px 20px 20px 40px;
+      color: var(--white);
+    }
+
+    .Filter-by-Category,
+    .Products {
+      margin-top: 30px;
+    }
+
+    .Filter-by-Category {
+      position: sticky;
+      top: 100px;
+      box-shadow: 0 0 0.5rem #f8f8f8, 0 0 10px rgba(0, 0, 0, 0.1);
+      padding: 20px;
+      border-radius: 5px;
+      margin-bottom: 50px;
+
+      .form-check {
+        padding-top: 12px;
+      }
+
+      .form-check-input:checked {
+        background-color: var(--black);
+        border-color: var(--black);
+      }
+
+      .form-check-input:focus {
+        box-shadow: none;
+      }
+    }
+
+    .Filter-by-Category h5 {
+      background-color: var(--black);
+      padding: 15px;
+      color: var(--white);
+      font-size: 16px;
+    }
+
+    .Products {
+      padding-left: 30px;
+    }
+
+    .total-prodoucts {
+      display: flex;
+      align-items: center;
+      margin-bottom: 0;
+      border-radius: 5px 0 0 5px;
+    }
+
+    .search-filter {
+      border-radius: 0px 5px 5px 0px;
+    }
+
+    .left,
+    .right {
+      padding: 0;
+    }
+
+    .right {
+      .form-control:focus {
+        background-color: var(--white);
+        border-color: #ccc;
+        outline: 0;
+        box-shadow: none;
+      }
+
+      .product {
+        text-align: center;
+        padding-bottom: 50px;
+        border: 1px solid #ccc;
+        border-radius: 9px;
+        margin-bottom: 27px;
+        padding: 10px;
+        height: 440px;
+        position: relative;
+
+        .badge {
+          background-color: var(--black) !important;
+        }
+
+        .product-image {
+          background-color: #f8f8f8;
+          height: 200px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          border-radius: 5px;
+
+          img {
+            width: 60%;
+          }
+        }
+
+        h6 {
+          padding-top: 25px;
+          font-size: 17px;
+        }
+
+        p {
+          color: var(--black);
+          font-size: 16px;
+          font-weight: 300;
+        }
+
+        .common-btn {
+          button {
+            margin-top: 20px;
+            width: 90%;
+            position: absolute;
+            bottom: 15px;
+            left: 11px;
+          }
+        }
+      }
+    }
+  }
+
+  #Ninja\ Blender\ -\ 72\ Oz,
+  img#Trace\ Minerals\ Water\ Additive {
+    width: 30% !important;
+  }
+
+  img#Journal\ \/\ Men\ -\ self-mastery,
+  img#Food\ Storage\ -\ BPA\ free\ plastic,
+  img#Knife\ Set,
+  img#Organifi\ Gold\ Superfood\ Supplement {
+    width: 40% !important;
+  }
+}
+
+@media only screen and (max-width: 600px) {
+  #shop {
+    #filter {
+      padding-left: 25px;
+      padding-right: 25px;
+      padding-bottom: 30px;
+
+      .total-prodoucts {
+        border-radius: 0;
+      }
+
+      .right {
+        .search-filter {
+          padding: 20px;
+        }
+
+        .Products {
+          padding-left: 0px;
+          padding-right: 0;
+
+          .product {
+            height: auto;
+
+            .common-btn button {
+              position: inherit;
+              width: 100%;
+            }
+          }
+
+          .product-image {
+            img {
+              width: 40%;
+            }
+
+            img#Journal\ \/\ Men\ -\ self-mastery {
+              width: 30% !important;
+            }
+
+            img#Food\ Storage\ -\ BPA\ free\ plastic {
+              width: 26% !important;
+            }
+
+            #Ninja\ Blender\ -\ 72\ Oz {
+              width: 18% !important;
+            }
+
+            img#Knife\ Set {
+              width: 27% !important;
+            }
+
+            img#Trace\ Minerals\ Water\ Additive {
+              width: 20% !important;
+            }
+
+            img#Organifi\ Gold\ Superfood\ Supplement {
+              width: 30% !important;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+@media only screen and (min-width: 600px) and (max-width:992px) {
+  #shop {
+    #filter {
+      .Filter-by-Category {
+        margin-top: 30px;
+      }
+    }
+  }
+}
+
+@media only screen and (min-width: 1600px) {
+  #shop {
+    max-width: 1440px;
+    margin: 0 auto;
+  }
+}

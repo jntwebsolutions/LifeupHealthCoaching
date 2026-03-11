@@ -1,0 +1,225 @@
+body#mini-course-page {
+  .bottom-header-inner {
+    border-radius: 35px;
+  }
+}
+#mini-course-test {
+  #banner {
+    padding-top: 100px;
+    padding-bottom: 100px;
+    text-align: center;
+    .textdesc {
+      padding-top: 15px;
+      padding-bottom: 5px;
+    }
+  }
+  /* COURSE DESCRIPTION */
+  #course-description {
+    padding-bottom: 100px;
+    .left {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      .textdesc {
+        padding-top: 15px;
+        padding-right: 80px;
+      }
+      ul {
+        padding-left: 0;
+        padding-top: 5px;
+        margin-bottom: 0;
+        li {
+          padding-bottom: 12px;
+        }
+      }
+      .common-btn {
+        margin-top: 15px;
+      }
+    }
+    img {
+      border-radius: 40px;
+    }
+  }
+  /* LEARN */
+  #learn {
+    padding-bottom: 100px;
+    padding-top: 20px;
+    .main-head,
+    .textdesc {
+      text-align: center;
+    }
+    .textdesc {
+      padding-top: 10px;
+    }
+    .learn-all-boxes {
+      padding-top: 30px;
+
+      .learn-box {
+        .number {
+          background-color: var(--main-color);
+          margin-bottom: 0;
+          width: 50px;
+          height: 50px;
+          border-radius: 50px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          font-weight: 600;
+          font-size: 20px;
+          margin-bottom: -30px;
+          z-index: 999;
+          position: relative;
+        }
+        .img {
+          padding-left: 15px;
+          img {
+            border-radius: 20px;
+          }
+        }
+        .main-head {
+          padding-left: 15px;
+          font-size: 22px;
+          line-height: 30px;
+          padding-top: 30px;
+          padding-bottom: 2px;
+        }
+        .textdesc {
+          font-size: 15px;
+          text-align: left;
+          padding: 0;
+          padding-left: 15px;
+        }
+      }
+    }
+  }
+  /* WHY IT WORKS */
+  #why-it-works {
+    padding-bottom: 100px;
+    .left {
+      padding: 70px 70px;
+      border-radius: 40px;
+      text-align: center;
+      background-color: var(--main-color);
+      display: flex;
+      align-items: center;
+      .pattern-word:after {
+        background-image: url(../assests/white-pattern.webp);
+      }
+      .reset {
+        font-size: 17px;
+        padding-top: 20px;
+        padding-bottom: 10px;
+      }
+      .textdesc {
+        line-height: 2rem;
+      }
+    }
+    .right {
+      background-color: #d9d9d9;
+      border: 1px solid var(--main-color);
+      border-radius: 40px;
+      padding: 40px;
+      .main-head {
+        font-size: 25px;
+        padding-bottom: 20px;
+      }
+      .icon-list {
+        text-align: left;
+        padding-bottom: 10px;
+        .main-head {
+          font-size: 19px;
+          font-weight: 500;
+          line-height: 48px;
+          padding-bottom: 0;
+        }
+        .textdesc {
+          font-size: 15px;
+        }
+      }
+    }
+  }
+  /* MEET YOUR COACH */
+  #meet-your-coach {
+    padding-bottom: 100px;
+    .main-head {
+      padding-right: 200px;
+    }
+    .textdesc {
+      line-height: 2rem;
+      padding-top: 15px;
+      padding-bottom: 10px;
+    }
+    .left {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .right {
+      .pattern {
+        display: flex;
+        justify-content: flex-end;
+        padding-left: 20px;
+        img {
+          border-radius: 20px;
+          height: 420px;
+          width: 70%;
+        }
+      }
+      .image {
+        margin-top: -380px;
+        padding-left: 30px;
+        img {
+          height: 340px;
+          object-fit: cover;
+          border-radius: 20px;
+          object-position: top;
+          width: 60%;
+        }
+      }
+    }
+  }
+  /* MORE COURSES */
+  #more-courses {
+    text-align: center;
+    padding-bottom: 30px;
+    .left {
+      padding-right: 20px;
+    }
+    .right {
+      padding-left: 20px;
+    }
+    img {
+      height: 350px;
+      object-fit: cover;
+      border: 4px solid var(--main-color);
+      border-radius: 40px;
+      width: 100%;
+    }
+    .text {
+      text-align: left;
+      padding-top: 30px;
+      .main-head {
+        text-align: left;
+        font-size: 24px;
+        line-height: 2rem;
+        padding-right: 50px;
+      }
+      .textdesc {
+        text-align: justify;
+        padding-top: 15px;
+        padding-right: 20px;
+      }
+    }
+    .more-courses-boxes {
+      padding-top: 50px;
+    }
+  }
+  /* ENROLLMENT */
+  #enrollment {
+    background-color: var(--main-color);
+    padding-top: 80px;
+    padding-bottom: 80px;
+    text-align: center;
+    margin-bottom: 40px;
+  }
+}

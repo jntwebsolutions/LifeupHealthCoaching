@@ -1,0 +1,460 @@
+#about-page {
+  #page-banner {
+    background-image: url(../assests/about-banner.webp);
+  }
+
+  #about-derek {
+    padding-top: 100px;
+    padding-bottom: 100px;
+
+    .left {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+
+      .main-head {
+        padding-bottom: 25px;
+        color: var(--black);
+      }
+
+      .textdesc {
+        text-align: justify;
+      }
+
+      ul {
+        padding-top: 15px;
+
+        li {
+          list-style: disc;
+        }
+      }
+    }
+
+    .right {
+      padding-left: 50px;
+    }
+
+    img {
+
+      border-radius: 20px;
+    }
+
+    .experience {
+      margin-top: -117px;
+      position: relative;
+      z-index: 1;
+      margin-left: -50px;
+    }
+  }
+
+  /* WHAT I OFFER */
+  #what-offer {
+    background-color: #eeede9;
+    padding-top: 100px;
+    padding-bottom: 100px;
+
+    .main-head {
+      text-align: center;
+      color: var(--black);
+    }
+
+    .all-boxes {
+      padding-top: 50px;
+
+      .offer-box {
+        box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+        background-color: var(--white);
+        border-radius: 30px;
+        padding: 10px;
+        height: 650px;
+        position: relative;
+
+        img {
+          border-radius: 30px;
+          height: 250px;
+          object-fit: cover;
+          object-position: top;
+          width: 100%;
+        }
+
+        .content {
+          padding: 15px 20px 20px 20px;
+
+          .main-head {
+            text-align: left;
+            font-size: 21px;
+            line-height: 1.9rem;
+            font-weight: 700;
+            margin-top: 20px;
+            color: var(--black);
+          }
+
+          .textdesc {
+            color: #000;
+            font-size: 15px;
+          }
+
+          .common-btn {
+            position: absolute;
+            bottom: 30px;
+
+            button {
+              margin-top: 40px;
+            }
+          }
+        }
+      }
+
+      .apply-now {
+        .content {
+          .common-btn {
+            button {
+              padding: 12px 14px;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  /* WHY LIFEUP? */
+  #why-lifeup {
+    background-color: var(--main-color);
+    border-radius: 40px;
+    margin-top: 60px;
+    margin-bottom: 60px;
+    padding-top: 0px;
+
+    .left {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+
+      .main-head {
+        padding-bottom: 30px;
+      }
+
+      .textdesc {
+        text-align: justify;
+      }
+    }
+
+    .pattern-word:after {
+      background-image: url(../assests/white-pattern.webp);
+    }
+  }
+}
+
+.funfacts-wrapper {
+  padding-top: 15px;
+}
+
+.funfacts-container {
+  display: flex;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.funfact-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 150px;
+}
+
+.circular-progress {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background: conic-gradient(black 0deg, white 0deg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  margin-bottom: 10px;
+  transition: background 1.5s ease-out;
+}
+
+.circular-progress.animate {
+  background: conic-gradient(black calc(var(--value) * 1deg * 3.6), white 0deg);
+}
+
+.circular-progress::before {
+  content: "";
+  position: absolute;
+  width: 85%;
+  height: 85%;
+  background-color: #f3e300;
+  border-radius: 50%;
+  z-index: 1;
+}
+
+.progress-text {
+  z-index: 2;
+  font-size: 24px;
+  font-weight: 400;
+  position: relative;
+}
+
+.funfact-text {
+  max-width: 140px;
+  font-size: 14px;
+  font-weight: 400;
+  padding-top: 6px;
+}
+
+@media only screen and (max-width: 600px) {
+  #about-page {
+    #about-derek {
+      padding-top: 60px;
+
+      .sessions {
+        padding-top: 0 !important;
+      }
+
+      .left {
+        text-align: center;
+
+        ul {
+          padding-left: 0;
+        }
+
+        .textdesc {
+          text-align: center;
+        }
+
+        ul {
+          li {
+            list-style: none;
+          }
+        }
+      }
+
+      .right {
+        padding-left: 0;
+      }
+
+      img {
+        padding-left: 0;
+        padding-top: 20px;
+      }
+
+      .experience {
+        margin-left: 15px;
+      }
+    }
+
+    #what-offer {
+      padding-bottom: 50px;
+      padding-top: 40px;
+
+      .row {
+        justify-content: center;
+
+        .all-boxes {
+          padding-top: 30px;
+
+          .padding-0 {
+            padding-left: 0;
+            padding-right: 0;
+          }
+
+          .offer-box {
+            margin-bottom: 30px;
+            height: auto;
+
+            .content {
+              text-align: center;
+              padding: 15px 10px 20px;
+
+              .main-head {
+                text-align: center;
+                font-size: 20px !important;
+                margin-top: 5px;
+                padding-bottom: 5px;
+                line-height: 29px !important;
+              }
+
+              .common-btn {
+                position: inherit;
+
+                button {
+                  margin-top: 0px;
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+
+    #why-lifeup {
+      border-radius: 0px;
+      margin-top: 0;
+      padding-top: 50px;
+      text-align: center;
+
+      .left {
+        .main-head {
+          padding-bottom: 15px;
+        }
+
+        .textdesc {
+          text-align: center;
+        }
+
+        .funfacts-container {
+          flex-wrap: inherit;
+          gap: 10px;
+
+          .circular-progress {
+            width: 70px;
+            height: 70px;
+
+            .progress-text {
+              font-size: 18px;
+            }
+
+            .funfact-text {
+              font-size: 12px;
+            }
+          }
+
+          img {
+            width: 70%;
+          }
+        }
+      }
+
+      img {
+        width: 70%;
+      }
+    }
+
+    #real-people-real-transformations {
+      padding-bottom: 60px;
+      padding-top: 60px;
+
+      .all-before-after {
+        .left {
+          padding-right: 0px;
+        }
+
+        .middle {
+          padding-left: 0px;
+          padding-right: 0px;
+          margin-top: 30px;
+        }
+
+        .right {
+          padding-left: 0;
+          margin-top: 30px;
+        }
+      }
+    }
+  }
+}
+
+@media only screen and (min-width: 600px) and (max-width: 992px) {
+  #about-page {
+    #about-derek {
+      text-align: left;
+      padding-top: 80px;
+
+      .left {
+        .textdesc {
+          text-align: left;
+        }
+      }
+
+      img {
+        width: 60%;
+      }
+    }
+
+    #what-offer {
+      padding-top: 80px;
+      padding-bottom: 60px;
+
+      .row {
+        justify-content: center;
+        padding-left: 0;
+        padding-right: 0;
+      }
+
+      .all-boxes {
+        .offer-box {
+          margin-bottom: 30px;
+          height: auto;
+
+          img {
+            width: 100%;
+            height: 400px;
+          }
+
+          .content {
+            text-align: center;
+
+            .main-head {
+              font-size: 30px !important;
+              line-height: 42px !important;
+              text-align: center;
+            }
+
+            .common-btn {
+              position: inherit;
+
+              button {
+                margin-top: 20px;
+              }
+            }
+          }
+        }
+      }
+    }
+
+    #why-lifeup {
+      margin-top: 80px;
+      margin-bottom: 80px;
+      padding: 45px 25px 0 25px;
+      border-radius: 0;
+
+      .left {
+        .textdesc {
+          text-align: center;
+        }
+
+        .main-head {
+          padding-bottom: 10px;
+          text-align: center;
+        }
+
+        .funfacts-container {
+          justify-content: space-between;
+        }
+      }
+
+      img {
+        width: 60%;
+      }
+    }
+
+  }
+}
+
+@media only screen and (min-width: 1600px) {
+  #about-page {
+    max-width: 1440px;
+    margin: 0 auto;
+
+    #about-derek img {
+      height: 680px;
+      object-fit: cover;
+      object-position: top;
+    }
+  }
+}
